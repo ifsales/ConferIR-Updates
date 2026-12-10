@@ -1,15 +1,15 @@
 {
     "produto":  "ConferIR",
-    "versao":  "3.8.2.137",
-    "data":  "2026-11-28",
-    "titulo":  "ConferIR 3.8.2.137",
-    "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.137/ConferIR_Setup_3.8.2.137.exe",
-    "arquivo":  "ConferIR_Setup_3.8.2.137.exe",
-    "sha256":  "428354fba4642593500c50c6ffaf287de3172ce0016c06f57ada0a76602f14ab",
+    "versao":  "3.8.2.138",
+    "data":  "2026-12-10",
+    "titulo":  "ConferIR 3.8.2.138",
+    "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.138/ConferIR_Setup_3.8.2.138.exe",
+    "arquivo":  "ConferIR_Setup_3.8.2.138.exe",
+    "sha256":  "6fa561103ec13cd973a03ed7406f2e4a4cee3af98cdd6bae970df120408cd246",
     "portable":  {
-                     "arquivo":  "ConferIR_Portable_3.8.2.137.zip",
-                     "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.137/ConferIR_Portable_3.8.2.137.zip",
-                     "sha256":  "487410887eeccecc826f7788df44b1261f070a7d7b7674b9f94d822d7f8bda6b"
+                     "arquivo":  "ConferIR_Portable_3.8.2.138.zip",
+                     "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.138/ConferIR_Portable_3.8.2.138.zip",
+                     "sha256":  "2abb378d27660ad0ee09473cdeb4e60613b06cb5095b880bef8e68fd89e514ce"
                  },
     "obrigatoria":  false,
     "descricao":  [
