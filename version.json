@@ -1,19 +1,18 @@
 {
     "produto":  "ConferIR",
-    "versao":  "3.8.2.139",
+    "versao":  "3.8.2.140",
     "data":  "2026-12-11",
-    "titulo":  "ConferIR 3.8.2.139",
-    "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.139/ConferIR_Setup_3.8.2.139.exe",
-    "arquivo":  "ConferIR_Setup_3.8.2.139.exe",
-    "sha256":  "42ae6bf122ca57b47aa8cbaa26f1413074a0d774489a05b1c9d1e67db1a1899c",
+    "titulo":  "ConferIR 3.8.2.140",
+    "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.140/ConferIR_Setup_3.8.2.140.exe",
+    "arquivo":  "ConferIR_Setup_3.8.2.140.exe",
+    "sha256":  "5bc50854ff6184eb1e227cfe891183c6455bb01ecf19c5c4867aa3cbb58040b9",
     "portable":  {
-                     "arquivo":  "ConferIR_Portable_3.8.2.139.zip",
-                     "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.139/ConferIR_Portable_3.8.2.139.zip",
-                     "sha256":  "9d5fca102f848f1dcd729f4cea8b97470041565e0ef6dbfbbbd8249fc8f7d96a"
+                     "arquivo":  "ConferIR_Portable_3.8.2.140.zip",
+                     "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.140/ConferIR_Portable_3.8.2.140.zip",
+                     "sha256":  "36a515931cd52bc9dd52eb89ae621c6a2ccb2bbcd0e0d91059bd3d8bc72d62ca"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "S-5002 por CPF dos exibidos na Conciliação, pelo Portal eSocial (pedido do usuário)",
-                      "Recibo no arquivo do ifEsocial (pedido do usuário; ifEsocial 1.8.24)"
+                      "Recibo do S-1200/S-1202/S-1207 gravado na importação (pedido do usuário)"
                   ]
 }
