@@ -13,7 +13,7 @@
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "CPFs por rodada no cadastro da entidade (pedido do usuário)",
-                      "Folha só com o desconto simplificado não aparece como \"Não enviado\" (pedido do usuário)"
+                      "CPFs por rodada no cadastro da entidade",
+                      "Folha só com o desconto simplificado não aparece como \"Não enviado\""
                   ]
 }
