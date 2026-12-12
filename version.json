@@ -1,18 +1,18 @@
 {
     "produto":  "ConferIR",
-    "versao":  "3.8.2.142",
-    "data":  "2026-12-11",
-    "titulo":  "ConferIR 3.8.2.142",
-    "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.142/ConferIR_Setup_3.8.2.142.exe",
-    "arquivo":  "ConferIR_Setup_3.8.2.142.exe",
-    "sha256":  "66000ff32580493e6d66a9f2b2e2fc9aa15c0b6987d2fea9765bca34e8b1894f",
+    "versao":  "3.8.2.147",
+    "data":  "2026-12-12",
+    "titulo":  "ConferIR 3.8.2.147",
+    "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.147/ConferIR_Setup_3.8.2.147.exe",
+    "arquivo":  "ConferIR_Setup_3.8.2.147.exe",
+    "sha256":  "da1c986a16a2fa8aae3e9a3384b04bdcf77b8c3a9c4b278e3b932296cf65c678",
     "portable":  {
-                     "arquivo":  "ConferIR_Portable_3.8.2.142.zip",
-                     "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.142/ConferIR_Portable_3.8.2.142.zip",
-                     "sha256":  "6345ae0d5dbbae278a6bbf48ed0918efd1e52e0168f972c389f848f7df7aff43"
+                     "arquivo":  "ConferIR_Portable_3.8.2.147.zip",
+                     "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.147/ConferIR_Portable_3.8.2.147.zip",
+                     "sha256":  "1c94027ab34b5b59db0e884ad214e790a308fbfd717c1fc13fca66cafdf945c1"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Recibo do S-1210 no arquivo do ifEsocial (ifEsocial 1.8.27)"
+                      "Exportar para o ifEsocial: divergência do 13º rescisório"
                   ]
 }
