@@ -1,19 +1,18 @@
 {
     "produto":  "ConferIR",
-    "versao":  "3.8.2.141",
+    "versao":  "3.8.2.142",
     "data":  "2026-12-11",
-    "titulo":  "ConferIR 3.8.2.141",
-    "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.141/ConferIR_Setup_3.8.2.141.exe",
-    "arquivo":  "ConferIR_Setup_3.8.2.141.exe",
-    "sha256":  "a183c9347798936b121760c688f7597c74561899c14354836a9be846356247da",
+    "titulo":  "ConferIR 3.8.2.142",
+    "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.142/ConferIR_Setup_3.8.2.142.exe",
+    "arquivo":  "ConferIR_Setup_3.8.2.142.exe",
+    "sha256":  "66000ff32580493e6d66a9f2b2e2fc9aa15c0b6987d2fea9765bca34e8b1894f",
     "portable":  {
-                     "arquivo":  "ConferIR_Portable_3.8.2.141.zip",
-                     "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.141/ConferIR_Portable_3.8.2.141.zip",
-                     "sha256":  "505ed541c55cecc5ae3302c823d76ad09efce581511deca9c843bdd31519e1af"
+                     "arquivo":  "ConferIR_Portable_3.8.2.142.zip",
+                     "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.142/ConferIR_Portable_3.8.2.142.zip",
+                     "sha256":  "6345ae0d5dbbae278a6bbf48ed0918efd1e52e0168f972c389f848f7df7aff43"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "CPFs por rodada no cadastro da entidade",
-                      "Folha só com o desconto simplificado não aparece como \"Não enviado\""
+                      "Recibo do S-1210 no arquivo do ifEsocial (pedido do usuário; ifEsocial 1.8.27)"
                   ]
 }
