@@ -1,20 +1,18 @@
 {
     "produto":  "ConferIR",
-    "versao":  "3.8.2.149",
-    "data":  "2026-12-19",
-    "titulo":  "ConferIR 3.8.2.149",
-    "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.149/ConferIR_Setup_3.8.2.149.exe",
-    "arquivo":  "ConferIR_Setup_3.8.2.149.exe",
-    "sha256":  "b7bf16a2f905ca5e3c981c798057d9494f5aba8e9739535f7d97da3a3702be97",
+    "versao":  "3.8.2.150",
+    "data":  "2026-12-22",
+    "titulo":  "ConferIR 3.8.2.150",
+    "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.150/ConferIR_Setup_3.8.2.150.exe",
+    "arquivo":  "ConferIR_Setup_3.8.2.150.exe",
+    "sha256":  "f210a036ba89bac9e8947aa49d28914e0a8a99cca632eda84338e956f9ea23f7",
     "portable":  {
-                     "arquivo":  "ConferIR_Portable_3.8.2.149.zip",
-                     "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.149/ConferIR_Portable_3.8.2.149.zip",
-                     "sha256":  "70d9430851f87952328e99a323c95fb71d5f10845e272a7cc3d0a26a57984674"
+                     "arquivo":  "ConferIR_Portable_3.8.2.150.zip",
+                     "download":  "https://github.com/ifsales/ConferIR-Updates/releases/download/v3.8.2.150/ConferIR_Portable_3.8.2.150.zip",
+                     "sha256":  "3ee6f5b63fa0ba73b98ab5c3819bb9f5e475227646c4fa8dc406ca52da42bcfe"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Leiaute do eSocial em produção desde 14/12/2026 (NT 07 e 08/2026)",
-                      "Salário-paternidade na análise das rubricas",
-                      "Informe de Rendimentos: ressarcimento de plano de saúde e reembolso médico"
+                      "\"Não enviado\" só com a dedução do dependente"
                   ]
 }
